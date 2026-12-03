@@ -3,7 +3,7 @@
 ### Frontend Developer | React.js | Next.js | TypeScript
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/alan-thadathil)
-![Location](https://img.shields.io/badge/Location-Kerala%2C%20India-2ea44f?style=for-the-badge)
+![Location](https://img.shields.io/badge/Location-Kochi%2C%20Kerala-2ea44f?style=for-the-badge)
 
 I'm a Software Engineer passionate about building **modern, responsive, and user-friendly web applications**.
 
