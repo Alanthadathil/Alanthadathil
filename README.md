@@ -1,4 +1,4 @@
-# Hi, I'm Alan Sebastian 👋
+# Hi, I'm Alan Sebastian
 
 ### Frontend Developer | React.js | Next.js | TypeScript
 
@@ -11,7 +11,7 @@ With **4+ years of experience** in web development, I primarily work with **Reac
 
 ---
 
-## 🚀 Tech Stack
+## Tech Stack
 
 **Frontend**
 
